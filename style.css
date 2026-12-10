@@ -1,0 +1,170 @@
+@import url("https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css");
+html {
+  margin: 0;
+  padding: 0;
+}
+* {
+  margin: 0;
+  color: var(--ctp-mocha-text);
+  font-family:
+    "Tahoma", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", "Arial",
+    "sans-serif";
+  font-weight: normal;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+header,
+main,
+footer,
+.forfattarmargin {
+  padding: 3%;
+}
+header,
+footer,
+main {
+  background-color: var(--ctp-mocha-base);
+}
+header p a,
+ul p {
+  font-style: italic;
+}
+hr {
+  margin: 3% 0;
+}
+nav {
+  display: grid;
+  justify-content: space-around;
+  grid-template-columns: repeat(4, max-content);
+  padding: 3% 0;
+}
+nav a,
+nav p {
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  color: var(--ctp-mocha-blue);
+}
+footer,
+a {
+  text-decoration: none;
+}
+li a {
+  font-weight: bold;
+}
+
+img {
+  width: 100%;
+  display: block;
+  height: 100%;
+  object-fit: contain;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-weight: bold;
+  padding: 3% 0;
+}
+.padding0,
+.pickerbox h4 {
+  padding: 0;
+}
+.bgbox {
+  padding: 3%;
+  background-color: var(--ctp-mocha-surface0);
+  border-radius: 10px;
+}
+.pickerbox {
+  padding: 3%;
+  background-color: var(--ctp-mocha-surface1);
+  border-radius: 10px;
+  margin: 3% 0;
+}
+.textbox {
+  background-color: var(--ctp-mocha-surface2);
+  border-radius: 10px;
+  padding: 3%;
+  margin: 3% 0;
+  align-self: stretch;
+}
+.materiallink:hover {
+  color: var(--ctp-mocha-blue);
+}
+.center {
+  display: grid;
+  justify-content: center;
+  background: none;
+  text-align: center;
+  padding-bottom: 3%;
+}
+.hidden {
+  display: none;
+}
+.home {
+  border-radius: 10px 10px 0 0;
+}
+.credits {
+  border-radius: 0 0 10px 10px;
+}
+.bigimg {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.noradius {
+  border-radius: 0;
+}
+#title {
+  font-family: "Copperplate Gothic Bold Regular";
+  font-size: 8vw;
+}
+@font-face {
+  font-family: "Copperplate Gothic Bold Regular";
+  src: url(.assets/COPRGTB.woff) format("woff");
+  font-display: swap;
+}
+@media (min-width: 600px) {
+  header .spacebox,
+  footer .spacebox {
+    display: block;
+  }
+  nav {
+    font-size: 1.5em;
+  }
+  .home {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3%;
+  }
+  .credits, .forfattaren .center {
+    grid-column: 1/-1;
+  }
+  .material {
+    width: 80%;
+  }
+  .centermain {
+    display: grid;
+    justify-items: center;
+  }
+  .imgbox {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+  .bigimg {
+    aspect-ratio: 9/16;
+    overflow: hidden;
+  }
+  .forfattaren {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .materiallink {
+    font-size: 1.1rem;
+  }
+}
+@media (min-width: 1200px) {
+  .home {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
