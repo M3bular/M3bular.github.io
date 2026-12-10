@@ -120,7 +120,7 @@ h4 {
 }
 @font-face {
   font-family: "Copperplate Gothic Bold Regular";
-  src: url(.assets/COPRGTB.woff) format("woff");
+  src: url("assets/COPRGTB.woff") format("woff");
   font-display: swap;
 }
 @media (min-width: 600px) {
